@@ -1,0 +1,12 @@
+# Never commit secrets
+.env
+*.key
+groq_key*
+secrets*
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.vscode/

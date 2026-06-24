@@ -1,0 +1,164 @@
+# TakeMeter — Planning
+
+> Working notes and design decisions, written **before** data collection.
+> The polished, reader-facing version of this lives in `README.md`.
+
+---
+
+## 1. Community
+
+**Community:** Comment sections of a **YouTube sports breakdown / film-room channel**
+(candidate channels below — pick one and lock it before collecting).
+
+Candidate channels (pick ONE, note it here once chosen):
+- `[ ]` **JxmyHighroller** — NBA analysis/storytelling; comments range from genuine tactical points to pure hype.
+- `[ ]` **Thinking Basketball** — heavy film/stat analysis; attracts both serious analysis and contrarian hot takes.
+- `[ ]` **Coach Nick / BBALLBREAKDOWN** — tactical breakdowns; strong analysis-vs-reaction split.
+- `[ ]` **JJ Redick / mainstream NBA show clips** — broader audience → more reaction/hot-take noise (good for balance).
+
+**Chosen channel:** `__________` (fill in)
+
+**Why this community is a good fit for classification:**
+Sports breakdown videos provoke a wide *quality spectrum* of comments in the same thread:
+some viewers respond with film/stat-backed arguments, some drop a confident one-liner with
+no support, and many just react emotionally ("GOAT", "this aged well 😂"). That natural
+variance is exactly what a discourse-quality classifier needs — if every comment were the
+same register, there'd be nothing to learn. The "analysis vs. hot take vs. reaction"
+distinction is also something the community itself recognizes and argues about constantly.
+
+---
+
+## 2. Labels (taxonomy)
+
+Three mutually exclusive labels. A comment gets **exactly one**.
+
+### `analysis`
+**Definition:** The comment makes a structured argument backed by specific, verifiable
+evidence — a stat, a play/tactical observation, a historical comparison, or a concrete
+mechanism. If you removed the opinion, there would still be a reason left standing.
+
+Examples:
+1. > "People forget his on/off was +12 that season — the offense completely fell apart when he sat, which is why the 'empty stats' argument doesn't hold up."
+2. > "The reason the zone worked here is the weak-side defender is cheating two steps toward the nail, so the corner skip is always open. Watch the help rotation at 4:12."
+
+### `hot_take`
+**Definition:** A bold, confident *opinion* stated as fact with little or no supporting
+evidence. The claim might be true, but the comment **asserts** rather than **argues**.
+Evidence, if present, is vague, cherry-picked, or decorative.
+
+Examples:
+1. > "He's the most overrated player of the decade and it's not even close."
+2. > "Prime Iverson beats any guard in today's league, easy. Nobody could check him."
+
+### `reaction`
+**Definition:** An immediate emotional or expressive response to the video or moment.
+Little to no argument — the comment is expressing a *feeling*, hype, a joke, or a one-liner.
+
+Examples:
+1. > "BROO this edit goes crazy 🔥 chills every time"
+2. > "Nah this aged like milk 💀💀"
+
+---
+
+## 3. Hard edge cases (decision rules)
+
+> The required "3 difficult examples I actually labeled" get appended here during Milestone 3.
+
+**Edge case A — opinion + one decorative stat.**
+> "LeBron is overrated, his Finals record is 4-6."
+Could be `analysis` (cites a stat) or `hot_take` (accusatory framing, cherry-picked number).
+**Decision rule:** If the evidence would genuinely support the claim once you strip the
+opinion framing → `analysis`. If the stat is selected *for effect* and isn't part of real
+reasoning → `hot_take`. A lone won-loss record used as a mic-drop → **`hot_take`**.
+
+**Edge case B — emotional reaction that contains a real point.**
+> "I'm SO tired of people ignoring that his defense single-handedly won them the series 😤"
+Emotional register (`reaction`) but there's an implicit claim.
+**Decision rule:** If the emotional expression is the *point* and the claim is unsupported
+assertion → judge by whether evidence is present. Pure emotion + bare assertion → `hot_take`
+if there's a clear contestable claim, `reaction` if it's mostly venting/hype with no
+arguable claim. Tie-breaker: is there anything a person could *argue back against*? If yes →
+`hot_take`; if it's just a vibe → `reaction`.
+
+**Edge case C — question.**
+> "Wait why didn't they just double the post here?"
+**Decision rule:** A genuine analytical question that advances discussion → `analysis` only
+if it embeds a specific observation; a bare/rhetorical question → `reaction`.
+
+**Decision-rule summary (apply in order):**
+1. Is there specific, verifiable evidence that does real argumentative work? → `analysis`
+2. Else, is there a clear contestable claim asserted as fact? → `hot_take`
+3. Else (emotion, hype, joke, bare reaction) → `reaction`
+
+---
+
+## 4. Data collection plan
+
+- **Source:** Public top-level comments and replies on 3–5 videos from the chosen channel.
+- **Method:** Manual copy-paste into `data/takemeter_dataset.csv`. ~200 examples total.
+  Manual collection keeps me close to the data and is fast enough (~1–2 hrs).
+- **Target distribution:** ~33% per label; hard floor of **20% per label**, hard ceiling
+  of **70%** for any single label (assignment requirement).
+- **If a label is underrepresented after 200:** go find more videos/threads likely to
+  produce that label (e.g. seek tactical-breakdown threads for `analysis`, highlight/hype
+  videos for `reaction`) and collect targeted additional examples until each label ≥ 20%.
+- **Exclusions:** no comments behind auth, no bot/spam-link comments, no comments < ~3 words
+  that carry no signal (or bucket clearly empty ones as `reaction`).
+
+---
+
+## 5. Evaluation metrics
+
+- **Overall accuracy** — headline number, and the basis for the baseline-vs-fine-tuned
+  comparison. (Random guess on 3 classes ≈ 33%, so accuracy must clear that meaningfully.)
+- **Per-class precision / recall / F1** — accuracy alone hides class-specific failure.
+  I specifically expect `analysis` vs `hot_take` to be the hard boundary, so I need the
+  per-class F1 to see if one class is collapsing.
+- **Confusion matrix** — to see the *direction* of errors (e.g. analysis → hot_take), which
+  tells me exactly which boundary the model hasn't learned.
+- **Macro-F1** — because I care equally about all three classes despite any imbalance.
+
+Why these and not just accuracy: the interesting failure mode here is confusing the two
+"argument-shaped" classes (`analysis`/`hot_take`); a high overall accuracy could still hide
+a model that never correctly separates them. Per-class F1 + the confusion matrix surface that.
+
+---
+
+## 6. Definition of success
+
+- **Minimum bar (fine-tuning "worked"):** fine-tuned model beats the zero-shot Groq baseline
+  on overall accuracy **and** improves macro-F1.
+- **Good enough to be interesting:** every per-class F1 ≥ 0.60, macro-F1 ≥ 0.65.
+- **Deployment-useful (aspirational):** every per-class F1 ≥ 0.70, and the `analysis`
+  precision is high enough (≥ 0.70) that a "this is a substantive take" flag wouldn't be
+  noisy in a real community tool.
+- **Honest non-goal:** I do *not* expect >90% accuracy — this is a subjective, fuzzy-boundary
+  task. Suspiciously high accuracy would make me check for label leakage or too-easy labels.
+
+---
+
+## AI Tool Plan
+
+**Label stress-testing.** Before annotating, I'll give an LLM (Claude) my three definitions
++ decision rules and ask it to generate 5–10 boundary comments (especially analysis/hot_take
+borderline). Any it produces that I *can't* cleanly classify → I tighten the definitions
+here before labeling 200. *(Status: planned / done — note outcome here.)*
+
+**Annotation assistance.** Decision: `[ ] yes / [ ] no`. If yes, I'll paste batches of
+unlabeled comments + my definitions to an LLM for a *pre-label*, then **review and correct
+every single one** myself. I'll track pre-labeled rows with a `prelabeled` note in the CSV
+`notes` column so I can disclose it in the README AI-usage section. Skimming is not review.
+
+**Failure analysis.** After fine-tuning, I'll paste the list of misclassified test examples
+to an LLM and ask it to surface systematic patterns (label pair confused, post length,
+sarcasm, low-info posts). I will then **re-read the examples myself to verify** each claimed
+pattern before putting it in the report, and note anything I had to correct or discard.
+
+---
+
+## Stretch features (update before starting any)
+
+- `[ ]` Inter-annotator reliability (≥1 person labels 30+, report Cohen's kappa)
+- `[ ]` Confidence calibration
+- `[ ]` Error pattern analysis (systematic, not just per-example)
+- `[ ]` Deployed interface
