@@ -1,4 +1,134 @@
 text,label,notes
-"People forget his on/off was +12 that season — the offense fell apart when he sat, which is why the 'empty stats' take doesn't hold up.",analysis,"clear example row — delete or keep"
-"He's the most overrated player of the decade and it's not even close.",hot_take,"clear example row — delete or keep"
-"BROO this edit goes crazy 🔥 chills every time",reaction,"clear example row — delete or keep"
+"England actually looked entertaining. I didn't think I ever say that.",reaction,prelabeled
+"Kane was our best defender 😍",reaction,prelabeled; borderline hot_take (joke/emoji praise of a striker)
+"Thanks Tuchel for not picking the PR merchants Fodan/Palmer into the squad. now we can see actual teamplay.",hot_take,prelabeled
+"To be an English fan and to have an England game be one of the best viewing experience for neutrals makes me so confident",reaction,prelabeled
+"What I respected the most about England and Tuchel in this match is that they learnt from and corrected their mistakes in the first half",reaction,prelabeled; borderline analysis (names halftime adjustment but no mechanism)
+"Even when we won under Southgate, it was still depressing because of how we played. I'd rather lose gloriously, in a World Cup, than win in a pathetic way.",reaction,prelabeled
+"It felt good to be on the right side of Rice's corners made me realize I'm very biased towards Arsenal",reaction,prelabeled
+"Bringing on rashford and saka was the nail in the coffin for Croatia, great game 👍",reaction,prelabeled; borderline (causal claim about subs but hype form)
+"I might be Croatian but DAMN, this England squad has so much talent and sharpness... fair play man that was a cinema game",reaction,prelabeled
+"Get this watched and then go to bed for work tomorrow 😂",reaction,prelabeled; off-topic
+"Jude and Kane are just different levels",reaction,prelabeled; borderline hot_take (hype praise)
+"Bellingham was brilliant!",reaction,prelabeled
+"well played England, cheers from Croatia, good match",reaction,prelabeled
+"Anderson was immense",reaction,prelabeled
+"Having Saka, Rodgers and Rashford as Substitutes....UnFair",reaction,prelabeled
+"Best I've ever seen us play in the WC against a proper decent team.",reaction,prelabeled; borderline hot_take (superlative claim)
+"Yeah and we're not a one man army we're an 11 man army..",reaction,prelabeled
+"Anderson was unbelievable",reaction,prelabeled
+"Seriously need to tighten up defensively if we want to win it",hot_take,prelabeled; borderline analysis (names weakness, no specifics)
+"it was the most fun game so far",reaction,prelabeled
+"HE CANT BLOODY BELIEVE IT!!!!",reaction,prelabeled
+"Professional second half",reaction,prelabeled
+"What a performance. Reminded me of Germany between 2008-2014. They played ruthless football. I can see us obliterating teams during this tournament.",hot_take,prelabeled; historical comparison decorative + bold prediction
+"It was entertaining and we won. We've got a good manager and their decisions worked out. No need to overanalyse anything for once, just a fun evening.",reaction,prelabeled
+"Scoring 4 against an okay team capable of winning any game is a good beginning ✌️❤️🇬🇧",reaction,prelabeled
+"It will never be the best World Cup with these hydration breaks",hot_take,prelabeled; borderline reaction (complaint)
+"I don't remember England ever dominating a good team like that since probably La tournoi",reaction,prelabeled; historical reference but it's praise
+"Declan Rice should have had three assists today. His corners and reading of the game were excellent. Once he subbed off, England suddenly looked lost in midfield and crumbled defensively.",analysis,prelabeled; specific + causal (sub off -> midfield collapse)
+"It would be funny to look back at this video years to come, and say this was the moment it came home.",reaction,prelabeled
+"Well said Mark! Go England!",reaction,prelabeled
+"Thank god I booked tomorrow off",reaction,prelabeled; off-topic
+"When did England ever play like this before? ...let's go",reaction,prelabeled
+"Kane was everywhere lol😂 was even englands best CB!",reaction,prelabeled; joke
+"Rashford reminded broke Barcelona that Anthony Gordon is not better than him. He delivered the moment he came on ❤️❤️🫶⚽🔥",hot_take,prelabeled; comparative stance under emoji hype
+"I'm happy with the win but I have to give credit to Livaković. The score could have been so much higher if he wasn't between the sticks.",analysis,prelabeled; counterfactual point about the keeper
+"Tuchel Ball works, exciting to watch",reaction,prelabeled; slogan/hype
+"The most entertaining game of this world cup.",reaction,prelabeled
+"Spot on Mark G... its the best England game for 40 to 50 years.... they use to be so thrustrating... its coming home...",reaction,prelabeled
+"Drop John stones and bring on guehi",hot_take,prelabeled; selection opinion, no evidence
+"Just wanted us to see us play well for one game at an international tournament. Brilliant.",reaction,prelabeled
+"Elliot anderson is a machine",reaction,prelabeled
+"Respect from 🇩🇪 Was the Best game of tournament so far. Pressing, aggressive play especially after the changes.",reaction,prelabeled; borderline analysis (names pressing/changes, shallow)
+"We've seen enough. It's coming home.",reaction,prelabeled
+"Great performance. Mark is spot on, if this was Southgate we would've shut up shop n the play would've been awful. We looked soooo much better. It's coming home.",hot_take,prelabeled; Southgate counterfactual stance
+"We are going to give it a good go with attacking football. That's what fans want to see. Excellent.",reaction,prelabeled
+"As a United Stand viewer, I've never seen such lofty player ratings from Mark. Hats off Tuchel 👏",reaction,prelabeled; meta-comment
+"Cancel the rest of the tournament and award the trophy to England",reaction,prelabeled; joke/hyperbole
+"As a neutral spectator it is fun that England isn't the most boring team in the World Cup/Euros",reaction,prelabeled
+"One of the best performances I've seen from England at a World Cup",reaction,prelabeled; superlative praise
+"Great performance from England. Questionable defensively but I thought Tuchel's in game management was outstanding. The team faced a good opponent and got it over the line. Kane, Bellingham, Rashford, Saka, Rice so good today. Maybe it is coming home",reaction,prelabeled; borderline analysis (names defense + management but no mechanism)
+"Bellingham and Kane rotating between the 10 and 9 will cure me",reaction,prelabeled; names a tactical pattern but emotional hype form
+"I don't think we're using madueke enough down the wing. He's been an incredible threat and great at pushing us forward",hot_take,prelabeled; borderline analysis (prescriptive + light reason)
+"England played well, but the only problem was Barcelona's new signing — I mean Gordon 😅",reaction,prelabeled; joke
+"Anthony Invisible Gordon. What the hell was he doing?",reaction,prelabeled; dismissive quip
+"That was very interesting as an England fan. He put Reece James in midfield when he put Spence on… very impressive!",reaction,prelabeled; borderline analysis (notices a positional change, no why)
+"Anthony Gordon never lets the game settle, he presses like an absolute dawggg!!!",reaction,prelabeled; names pressing but pure hype
+"This is what happens when you play to your strengths.",reaction,prelabeled; platitude
+"The worldcup I saw the least because I am sleeping...",reaction,prelabeled; off-topic
+"This match was over when Harry Kane was given a do-over penalty kick.",hot_take,prelabeled; borderline analysis (penalty retake as pivotal)
+"He can't believe it lads",reaction,prelabeled
+"Definitely a game of two halves. First half we looked nervy, struggled to keep the ball, and scored from two dead ball situations. Second half we came alive and showed what we can do on the counter. Everyone is talking about the dodgy defence but we still need to control the ball in midfield more, linking defence and attack. This allowed Croatia to come back into the game and we had to soak up a lot of pressure before finishing them off. We can't rely on the counter against tougher opposition. Plenty to be encouraged about overall though.",analysis,prelabeled; detailed multi-point tactical breakdown
+"I DONT BELIEVE IT!!!!! we might acc win this shiii",reaction,prelabeled
+"What a result",reaction,prelabeled
+"where are all the pundits and influencers complaining abotu tuchels pick? Nowehre to be seen!",reaction,prelabeled; rhetorical gloat
+"Well said. I'm all in on TT and have been since the he got the job. Really pleased with this performance. Wasn't perfect but compared to our last Euros (you were spot on about that), it's exciting, positive, energetic football. This team is full of winners.",reaction,prelabeled; support/praise
+"And so it begins",reaction,prelabeled
+"There's a vengeance about England and it shows in their intensity",reaction,prelabeled; vibe
+"Thought Noni did alright tbh All the lads played well even subs",reaction,prelabeled; evaluation/praise
+"ITS COMING HOME!",reaction,prelabeled
+"Stones was missing. It's because Harry Kane was doubling as a defender at crucial moments that we didn't notice it.",analysis,prelabeled; causal observation (Kane covering masked Stones)
+"England KILLED it. Good job and love from Croatia. 🫶🏻",reaction,prelabeled
+"He knows what he is doing",reaction,prelabeled
+"Its been built around harry he has runners who go past him like they do at bayern he dictates the game hell of a player",analysis,prelabeled; tactical mechanism + Bayern comparison (low punctuation)
+"Don't get carried away boys good second half seen it before they not a top team we need to defend better but good start",hot_take,prelabeled; cautionary stance, no specifics
+"Pickford is a liability why try and save that shot with one hand??? Also puching crosses that should have been caught!",analysis,prelabeled; borderline hot_take (cites specific keeper errors but rant framing)
+"Best match England have played in a while! I thought it would be a typical snore fest! Glad as was wrong 🙌",reaction,prelabeled
+"As a Croatian congratulation to the English Team, that was by far the best Game. Hope WE See again in the Finals. 😊",reaction,prelabeled
+"I have been wanting Tuchel at United since Klopp joined Liverpool and was therefore was off the table. Top notch manager",reaction,prelabeled; personal praise
+"We beat Iran 6-2 at the start of the last World Cup",reaction,prelabeled; bare historical reference w/ implicit caution
+"Not a Bellingham fan and i don't really like him but in That second half he was fantastic",reaction,prelabeled; praise despite bias
+"Totally agree, in the second half we were dominant and Bellingham and Kane were awesome.",reaction,prelabeled
+"I can't believe I am in agreement with Mark 😮",reaction,prelabeled; meta
+"Best Ive seen England play at a major tournament",reaction,prelabeled; superlative praise
+"I couldn't believe he went attacking, I was full shocked because ive been so used to Carrick and Southgate. This is football, was still suprised Mainoo didnt get a go though",reaction,prelabeled; personal surprise + mild selection aside
+"Love seeing England going forward instead of parking the bus",reaction,prelabeled
+"""Destroy"" is not exactly the word that came to mind; more like ""lucky""",hot_take,prelabeled; contrarian stance (it was luck)
+"The quality coming off the bench is outstanding.",reaction,prelabeled; praise of depth
+"People are so miserable. They rather have a English manager and lose than have a foreign manager and win",hot_take,prelabeled; contestable opinion on the foreign-manager debate
+"Offensively we are exciting but defensively we are bad.. we won't go far in the tournament if our defense is like this",hot_take,prelabeled; borderline analysis (assessment + prediction, no mechanism)
+"Football's coming home❤️",reaction,prelabeled
+"Kane scored twice and drove me nuts coming back to just outside the 18 yard box.",reaction,prelabeled; notices Kane dropping deep but emotional framing
+"The best I have seen us play in years. What an entertaining watch. Come on England!",reaction,prelabeled
+"That was actually enjoying for once",reaction,prelabeled
+"Near the end of the game Rashford took a few jogging steps towards their ball carrying defender then suddenly sprinted, realizing this is new raised standard.",analysis,prelabeled; specific observation -> inference about intensity
+"I am Canadian- enjoy your show- was introduced to your show in the Euro Cup a few years ago- your passion for the English team is very real and engaging",reaction,prelabeled; meta/personal
+"It was everything we needed from the match.",reaction,prelabeled
+"Best world cup he's seen in years 🤣",reaction,prelabeled; mocking the host
+"Got to enjoy this game in person. Effing AMAZING",reaction,prelabeled
+"Learn from the first half. Play like the second",reaction,prelabeled; brief advice
+"You're right about going for more after scoring, no chance they play like that under Southgate vs Croatia when they go up.",hot_take,prelabeled; Southgate counterfactual
+"How come you gave Madueke 7 and Gordon 6.5? The difference in performance of the two players during yesterday game is quite big.",hot_take,prelabeled; challenges ratings, asserts gap, no specifics
+"Madueke wins a pen, Rice assists, Saka assists. Good statpadding for the Gunners.",hot_take,prelabeled; borderline analysis (lists contributions but cynical framing)
+"The hydration breaks are horrible",reaction,prelabeled; complaint
+"Pickford and Spence were a 7 for me. Pickford was important building from the back and escaping high press and Spences energy was amazing.",analysis,prelabeled; ratings with concrete reasons (build-up, beating press)
+"Don't let Harry Kane take a penalty in an English kit again.",hot_take,prelabeled; bold opinion
+"I respected klopp so much that i never doubted his team selection, i'd think oh id rather him start over him, but most games by the end id understand why he did it, i get that same feeling with tuchel already",reaction,prelabeled; personal trust sentiment
+"Crazy hearing Goldbridge say «I would have started Rashford»😂",reaction,prelabeled; meta/joke
+"This world cup is bringing the best out if everyone (-spain)",reaction,prelabeled; quip
+"The best England team to watch were 2002. Maybe not the most talented of all the teams, but go watch the highlights of that tournament. They were a great watch",hot_take,prelabeled; comparative claim, support is decorative (go watch)
+"Tuchel was right leave big names and create the balance in the team, they look really balance and dangerous cant wait next match 🎉",hot_take,prelabeled; Tuchel vindicated + balance claim, no specifics
+"Never seen England play like this!!!! Thanks Tuchel, finally we are playing with panache!!",reaction,prelabeled
+"At least they learned from their mistake",reaction,prelabeled; brief
+"Coming out second half and actually finishing them off hats off to England. Looked liked we played with some nuts",reaction,prelabeled
+"Tuchel is quality if we had Southgate we would've lost this match",hot_take,prelabeled; Southgate counterfactual
+"Its coming home",reaction,prelabeled
+"I don't remember Southgate ever making a positive change during games. Tuchel fixed all the first half problems and England improved dramatically in the second half.",hot_take,prelabeled; borderline analysis (bold Southgate generalization + observation)
+"I hope we keep Tuchel for 20 years",reaction,prelabeled; hype
+"Excellent performance by england, as a croatian I am actually satisfied with us, we pressed a lot and the younger players are balling",reaction,prelabeled; praise, mentions pressing
+"As a Chelsea fan, I knew Tuchel would be brilliant.",reaction,prelabeled; claim of foresight/praise
+"Giving madueke a 7 when you gave reece james a 7 is diabolical",hot_take,prelabeled; disagreement with ratings
+"Waiting to hear the hate for Tuchel. England looked their best form in years",reaction,prelabeled; gloat + praise
+"Happy with the way we played going forward. Hope its not scuppered by our defensive selections. Guehi needs to start, still think we should have chosen Maguire.",hot_take,prelabeled; selection opinions (Guehi/Maguire)
+"That pently shouldn't be repeated, if you are not bias you will see Livakovic's back leg on the line",analysis,prelabeled; cites specific detail (keeper back leg on line) to argue the retake was wrong
+"Southgate's England teams had so many easy run ins its easy to look at the position we finished and forget that was the first decent team we played.",analysis,prelabeled; contextual argument (easy fixtures vs first real test)
+"Hydration breaks will evolve into commercial breaks no doubt about it",hot_take,prelabeled; confident prediction
+"The fall is going to so funny when it happens.",reaction,prelabeled; cynical quip
+"I have to say people were criticizing FIFA for new format, and new rules, but this new format is amazing! You never get more than an hour a day without a game it's just constant entertainment! As for the new in game rules, i think the prem should add them, they make the games flow much better, less stop start more goals more chances. What a first week of World Cup",hot_take,prelabeled; borderline analysis (opinion on format with light reasoning)
+"It was telling that he said he had to remind the players to play and not be fearful. I think we will go far this tournament for sure",hot_take,prelabeled; references a quote then bold prediction
+"Big up Mark he knows his football..",reaction,prelabeled; meta
+"Tons of goals that's how we like it!!",reaction,prelabeled
+"I admit I was worrying about Tuchel but fair play at least he ain't scared to attack & let handbrake off",reaction,prelabeled; personal sentiment + light praise
+"Calgary calling-Shaky defence, powerful midfield, devastating attack. That could have been 6 or 7! We will improve in defence and Pickford will too. Modric and co. could not live with our pace and he gave away a pen and got subbed!",analysis,prelabeled; several specific observations (pace beat Modric -> pen -> sub)
+"I'm sure Pele would've loved AI",reaction,prelabeled; off-topic quip
