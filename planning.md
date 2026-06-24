@@ -85,10 +85,25 @@ arguable claim. Tie-breaker: is there anything a person could *argue back agains
 **Decision rule:** A genuine analytical question that advances discussion → `analysis` only
 if it embeds a specific observation; a bare/rhetorical question → `reaction`.
 
+**Edge case D — reaction-form comment that name-drops a stat or claim.**
+> "Why are we acting like 30/10/10 in an elimination game is normal??"
+> "People really forgot how bad he was in the 2011 Finals 💀"
+Delivered as a reaction (rhetorical question / dunk / emoji), but a real stat or contestable
+claim is present. Surfaced by the Milestone-2 label stress-test as the main strain point.
+**Form-over-content rule:** classify by *delivery, not by the mere presence of a number*. A
+stat name-dropped inside a "can you believe this" exclamation is decorative → `reaction` (or
+`hot_take` if it's a flat assertion). It's only `analysis` when the comment is actually trying
+to argue — it explains *why*, not just *what*. → first example `reaction`; second `hot_take`
+(flat contestable assertion) or `reaction` if read as pure venting.
+
 **Decision-rule summary (apply in order):**
-1. Is there specific, verifiable evidence that does real argumentative work? → `analysis`
+1. Is there specific, verifiable evidence that does real argumentative work — i.e. the comment
+   explains *why*, not just cites a number? → `analysis`
 2. Else, is there a clear contestable claim asserted as fact? → `hot_take`
 3. Else (emotion, hype, joke, bare reaction) → `reaction`
+4. **Form-over-content tie-breaker:** if delivered as a reaction (rhetorical question, dunk,
+   emoji-driven, no attempt to convince), a name-dropped stat is decorative — do **not** let it
+   promote the comment to `analysis`. `analysis` requires reasoning doing work, not data present.
 
 ---
 
@@ -142,7 +157,12 @@ a model that never correctly separates them. Per-class F1 + the confusion matrix
 **Label stress-testing.** Before annotating, I'll give an LLM (Claude) my three definitions
 + decision rules and ask it to generate 5–10 boundary comments (especially analysis/hot_take
 borderline). Any it produces that I *can't* cleanly classify → I tighten the definitions
-here before labeling 200. *(Status: planned / done — note outcome here.)*
+here before labeling 200. **Status: DONE.** Ran a 10-comment stress-test; 8/10 classified
+cleanly. The two strain points were both the same shape — a comment delivered as a
+*reaction* (rhetorical question / emoji dunk) that name-drops a stat or claim. Outcome: added
+**Edge Case D + the form-over-content tie-breaker** (rule 4) to §3 so a decorative stat can't
+promote a reaction to `analysis`. The boundary that held best was decorative-stat hot_takes
+(Edge Case A) — the existing rule already covered those.
 
 **Annotation assistance.** Decision: `[ ] yes / [ ] no`. If yes, I'll paste batches of
 unlabeled comments + my definitions to an LLM for a *pre-label*, then **review and correct
