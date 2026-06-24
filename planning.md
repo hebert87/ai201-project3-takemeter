@@ -117,6 +117,16 @@ to argue — it explains *why*, not just *what*. → first example `reaction`; s
 - **If a label is underrepresented after 200:** go find more videos/threads likely to
   produce that label (e.g. seek tactical-breakdown threads for `analysis`, highlight/hype
   videos for `reaction`) and collect targeted additional examples until each label ≥ 20%.
+
+> **What actually happened (logged during collection):** The first batch (133 comments) came
+> from a post-match *hype* video after a 4-0 England win. Result: `reaction` 72%,
+> `hot_take` 20%, `analysis` 8% — badly skewed, `reaction` over the 70% ceiling and
+> `analysis` far under the 20% floor. This is a *sourcing* artifact, not a labeling error:
+> post-win hype threads are structurally dominated by emotional reactions, and
+> mechanism-based `analysis` comments are rare there. **Remedy (chosen):** targeted
+> collection — pull `analysis` from tactical-breakdown / film-room / player-rating-review
+> videos and `hot_take` from debate / "is X overrated" / ranking / controversy videos, then
+> trim surplus `reaction` rows. Target ~70 per class (~210 total), each class 25–40%.
 - **Exclusions:** no comments behind auth, no bot/spam-link comments, no comments < ~3 words
   that carry no signal (or bucket clearly empty ones as `reaction`).
 
