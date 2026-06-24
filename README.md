@@ -10,31 +10,50 @@ YouTube sports breakdown channel. Each comment is classified as `analysis`, `hot
 
 ## Community choice and reasoning
 
-_TODO (Milestone 6 — can lift from `planning.md` §1):_ which channel, why its comments vary
-enough in quality to be an interesting classification task.
+The dataset is drawn from the **comment sections of YouTube football (soccer) breakdown /
+tactical-analysis channels** covering the 2026 World Cup. These threads were chosen because a
+single video's comments span the full quality spectrum the project cares about: dense,
+mechanism-based tactical arguments sit right next to bold one-line opinions and pure emotional
+reactions. The "analysis vs. hot take vs. reaction" distinction is one this community actively
+recognizes and argues over (commenters routinely debate whether a take is "real analysis" or
+just "lucky/hype"), which makes it a meaningful, community-grounded classification task. See
+[`planning.md`](planning.md) §1 for the full reasoning.
 
 ## Label taxonomy
 
 | Label | One-sentence definition | Example 1 | Example 2 |
 |-------|------------------------|-----------|-----------|
-| `analysis` | Structured argument backed by specific, verifiable evidence (stat, tactical observation, comparison). | _TODO_ | _TODO_ |
-| `hot_take` | Bold opinion asserted as fact with little/no real supporting evidence. | _TODO_ | _TODO_ |
-| `reaction` | Immediate emotional/expressive response — hype, joke, one-liner; no real argument. | _TODO_ | _TODO_ |
+| `analysis` | Structured argument backed by specific, verifiable evidence — a stat, a tactical/positional observation, or a comparison — that explains *why*, not just *what*. | "Declan Rice should have had three assists today. Once he subbed off, England suddenly looked lost in midfield and crumbled defensively." | "Netherlands literally did not press Japan in the first half and dropped into a mid block, respecting Japan's ability to play out of the press." |
+| `hot_take` | A bold opinion asserted as fact with little/no real supporting evidence (any evidence is vague, cherry-picked, or decorative). | "He's the most overrated player of the decade and it's not even close." | "Japanese coach is so much better than Koeman." |
+| `reaction` | An immediate emotional/expressive response — hype, joke, one-liner; no real argument. | "BROO this edit goes crazy 🔥 chills every time" | "Bellingham was brilliant!" |
 
-Full definitions and decision rules: see [`planning.md`](planning.md).
+Full definitions, the ordered decision rule, and edge-case rules: see [`planning.md`](planning.md).
 
 ## Data: collection, labeling, distribution
 
-- **Source:** _TODO (channel + which videos)._
-- **Labeling process:** _TODO (manual, definitions from planning.md, pre-label disclosure if used)._
+- **Source:** Public top-level comments and replies under World Cup 2026 match-breakdown
+  videos on YouTube football-analysis channels (a post-match England v Croatia reaction video,
+  plus tactical breakdowns of Portugal v DR Congo and Japan v Netherlands). Public comments
+  only; usernames, timestamps, and like-counts were stripped.
+- **Labeling process:** Comments were copy-pasted in raw batches and pre-labeled by an LLM
+  (Claude) against the definitions and ordered decision rule in `planning.md`, then **every row
+  was reviewed and corrected by hand**; borderline cases are flagged in the CSV `notes` column
+  (this LLM-assisted pre-labeling is disclosed in the AI usage section below). Non-English
+  comments were excluded (the base model is English-only), as were spam/links and zero-signal
+  noise. The `reaction` class was over-represented after collection (the post-match hype thread
+  was ~72% reaction), so collection was deliberately steered toward tactical-breakdown videos
+  to grow `analysis`/`hot_take`, and 38 of the lowest-signal reactions were trimmed for balance.
+- **3 difficult-to-label examples + decisions:** documented in [`planning.md`](planning.md) §3
+  (the "Brunos ego" cherry-picked-correlation case, the "Pickford is a liability" heated-but-
+  evidenced case, and the embedded-tactical-question case).
 - **Label distribution:**
 
 | Label | Count | % |
 |-------|------:|--:|
-| analysis | _TODO_ | _TODO_ |
-| hot_take | _TODO_ | _TODO_ |
-| reaction | _TODO_ | _TODO_ |
-| **Total** | _TODO_ | 100% |
+| analysis | 58 | 28.4% |
+| hot_take | 67 | 32.8% |
+| reaction | 79 | 38.7% |
+| **Total** | 204 | 100% |
 
 - **3 difficult-to-label examples + decisions:** _TODO (pull from planning.md §3)._
 

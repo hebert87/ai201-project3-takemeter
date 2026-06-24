@@ -62,7 +62,32 @@ Examples:
 
 ## 3. Hard edge cases (decision rules)
 
-> The required "3 difficult examples I actually labeled" get appended here during Milestone 3.
+### 3 genuinely difficult examples I labeled (and what I decided)
+
+**1. "Brunos ego is back after winning the PFA. Every time he controls the game Portugal
+plays bad. Last year Vitinha controlled the game and we won the Nations League."**
+Candidate labels: `analysis` vs `hot_take`. It *looks* like analysis — it cites a comparison
+(Vitinha controlling → won the Nations League) as evidence. **Decided `hot_take`.** Per Edge
+Case A, the "evidence" is a single cherry-picked correlation deployed to prop up an "ego" jab,
+not reasoning that does real work. Strip the opinion and you're left with one decorative data
+point, not an argument.
+
+**2. "Pickford is a liability why try and save that shot with one hand??? Also punching
+crosses that should have been caught!"**
+Candidate labels: `hot_take` vs `analysis`. The "liability" framing and the rant tone scream
+hot take. **Decided `analysis`.** Stripping the opinion leaves two specific, verifiable
+observations (the one-handed save attempt, punching catchable crosses) that genuinely support
+the claim — that's evidence doing argumentative work, even though the delivery is heated. This
+is the mirror image of #1: heated framing but *real* evidence vs calm-ish framing but
+*decorative* evidence.
+
+**3. "If the Netherlands start exploiting the wings faster with Van de Ven and Gakpo in the
+next match, do you see them topping the group easily?"**
+Candidate labels: `reaction` (it's a question) vs `analysis`. **Decided `analysis`.** Per Edge
+Case C, a question that embeds a specific tactical observation/proposal (exploit the wings
+with two named players) counts as analysis; only a *bare* question ("what should they do?")
+would be `reaction`. The hardest part: the question is *asking for a prediction*, which pulled
+toward reaction — but the embedded named-player tactical proposal is the deciding factor.
 
 **Edge case A — opinion + one decorative stat.**
 > "LeBron is overrated, his Finals record is 4-6."
